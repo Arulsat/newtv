@@ -1,7 +1,7 @@
 #EXTM3U
 
 #EXTINF:0, group-title="Tamil", Canada EETTV
-http://103.175.73.12:8080/live/151/151_0.m3u8
+https://xo.livexoapp13.workers.dev/api/public/stream?c=RQghsK7EeWbFvNFTTtZp56Thzf0yOM5YWE54ukf4mcjIl2M-agkr7qgcAtBY_gXhZd-vhcYNuJnh3eiAPaXiRSQHgkUeEO3uNGONHXFEThQOvG9v1iqn9IYS2BY5Gj1Caue6fIoCdM77NrnB6o6IPhaZgmaiRb1f-RBmsttp6XKuX3dMv0MbDytKDHaT-NJhDdc&ch=Cricbuzz&_hls_ts=1798563856662&_hls_ts=1798563867863
 #EXTINF:0, group-title="Tamil",Eet TV
 https://live.thendralcloud.in/thendraltv/d0dbe915091d400bd8ee7f27f0791303.sdp/chunks.m3u8
 #EXTINF:0, group-title="Tamil", Canada Tamils
