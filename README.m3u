@@ -1,7 +1,7 @@
 #EXTM3U
 #EXT-X-VERSION:3
 #EXT-X-STREAM-INF:PROGRAM-ID=1,BANDWIDTH=5550000
-http://103.175.73.12:8080/live/151/151_0.m3u8
+https://pordax2.pages.dev/api/livetv/proxy?url=https%3A%2F%2Fxo.livexoapp.workers.dev%2Fapi%2Fpublic%2Fstream%3Fc%3DfIn3pVv_nMw3fQdV808HnXTI8H27YAmlWtVupecz3UeQ1ussdFWSQyrxkBYUfkwu-ufbFdPW-dFw-IjX3IH55azhx9-LGP03SmaZbhgVNbstiOFbruWmwiQfjfcQCkVc4uuKEkVRX8gPKQzDd8XHVmJMOC9LVHTUujE2cw9KVF7Q1ExxZGGq__MpvpzFkIFlR90zsDIa6_Gh0g0%26ch%3DSTAR%2520Sports%2520Select%25201%2520HD
 #https://rolextv.one:443/live/8435630013/1234512345/140.m3u8
 #http://3tv.pro/play/live.php?mac=00:1A:79:13:6F:31&stream=315181&extension=m3u8
 xhttp://bosstv.click:8080/live/18012689/77561563/92704.m3u8
